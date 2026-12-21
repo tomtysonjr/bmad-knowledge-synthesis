@@ -8,4 +8,4 @@ tags: [recovery, knowledge, human-review]
 
 Invoke `knowledge-synthesis` after fixing a failure to review a proposed recovery record. It uses available conversation and project evidence, asks about missing details, and writes only after the developer approves the synopsis.
 
-The skill is manual: it does not intercept errors, retry operations, prompt during unattended work, or automatically apply saved guidance. Records are stored under `.bmad/knowledge-synthesis/` in the project by default.
+After one-time setup of a team-wide `bmad-customize` persistent fact, BMad coding workflows automatically consult `.bmad/knowledge-synthesis/` and apply only active, reusable records with matching preconditions. Capture remains manual; the skill does not intercept errors, retry operations, or prompt during unattended work. Other coding tools need their own project-instruction integration.

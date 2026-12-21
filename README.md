@@ -1,18 +1,20 @@
 # Knowledge Synthesis
 
-A local community module for preserving lessons from resolved failures. It does not modify or automatically intercept BMad workflows.
+A community module for capturing approved lessons from resolved failures and reusing them in future coding tasks in the same project.
 
-The `knowledge-synthesis` skill uses available evidence to propose recovery guidance. The developer can correct or decline the synopsis; no record is written without approval. See [Knowledge Synthesis](docs/knowledge-synthesis.md).
+The `knowledge-synthesis` skill uses available evidence to propose recovery guidance. The developer can correct or decline the synopsis; no record is written without approval. After one-time setup, BMad coding workflows automatically consult applicable reusable records. See [Knowledge Synthesis](docs/knowledge-synthesis.md).
 
 ## Local setup
 
-Install the skill from this local module folder using the Skills CLI, then ask `bmad` to run `setup knowledge-synthesis`:
+Install the skill from this GitHub repository using the Skills CLI, then ask `bmad` to run `setup knowledge-synthesis`:
 
 ```bash
-npx skills add /home/ttyson/Documents/GitHub/knowledge-synthesis/skills/knowledge-synthesis --skill '*'
+npx skills add https://github.com/tomtysonjr/bmad-knowledge-synthesis --skill '*'
 ```
 
-The module's update source points to this local folder. Change it before moving or publishing the module.
+On the first setup, follow the post-install instruction to configure a team-wide `bmad-customize` persistent fact for all `bmad-*` skills. It should tell each coding workflow to inspect `.bmad/knowledge-synthesis/*.md` before writing code and apply only records marked `status: active` and `reusable: true` whose preconditions match. After that one-time configuration, future BMad coding tasks use relevant records without asking the developer to invoke this skill. This rule applies to BMad workflows in the project; other coding tools need their own project instruction integration.
+
+The module's update source is the GitHub repository.
 
 ## Tests
 

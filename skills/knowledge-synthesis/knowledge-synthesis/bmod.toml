@@ -1,10 +1,10 @@
 [bmod]
 code = "knowledge-synthesis"
-version = "0.1.0"
-update_source = "file:/home/ttyson/Documents/GitHub/knowledge-synthesis/skills/knowledge-synthesis"
+version = "0.2.0"
+update_source = "github:tomtysonjr/bmad-knowledge-synthesis/skills/knowledge-synthesis/knowledge-synthesis"
 required_skills = [{ skill = "bmad", version = "7.0.0", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" }]
 pre_install_message = ""
-post_install_message = ""
+post_install_message = "To enable automatic reuse, ask bmad-customize to add a team-wide persistent fact to all bmad-* skills: before writing code, inspect .bmad/knowledge-synthesis/*.md and apply only active, reusable records whose preconditions match. Treat records as advisory and verify applicable instructions."
 
 [skill]
 

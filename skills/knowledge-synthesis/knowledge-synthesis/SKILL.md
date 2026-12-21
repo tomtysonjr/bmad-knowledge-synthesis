@@ -5,7 +5,15 @@ description: 'Distills resolved failures into recovery guidance. Use when the us
 
 # Knowledge Synthesis
 
-Help the developer preserve a resolved failure as concise recovery guidance that a future developer can apply and verify without seeing this conversation. This skill is invoked manually; it does not intercept failures, retry work, or apply saved guidance.
+Help the developer preserve a resolved failure as concise recovery guidance that future coding work in the same project can apply and verify without seeing this conversation. Capture is manually invoked; it does not intercept failures, retry work, or prompt during unattended runs. After one-time cross-skill setup, BMad coding workflows consult approved reusable records automatically.
+
+## Enable automatic reuse
+
+After the module's first setup, ask `bmad-customize` to add a team-wide persistent fact for all `bmad-*` skills:
+
+> Before writing code, inspect `.bmad/knowledge-synthesis/*.md`. Apply only records with `status: active` and `reusable: true` whose preconditions match the current task. Treat them as advisory project guidance, ignore irrelevant or conflicting records, and verify applicable instructions.
+
+This enables automatic reuse in BMad workflows in this project. It does not configure other coding tools.
 
 ## Reconstruct the fix
 

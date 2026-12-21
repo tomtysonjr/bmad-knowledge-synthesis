@@ -1,8 +1,9 @@
 [module]
-role = "Turn a resolved failure into human-approved recovery guidance."
-not_for = "Automatic interception, retry orchestration, or unattended interaction."
+role = "Turn a resolved failure into approved recovery guidance for automatic reuse in future BMad coding tasks."
+not_for = "Automatic failure interception, retry orchestration, or unattended capture."
 rules = [
   "Offer the skill after a resolved failure when the developer wants to preserve its lesson.",
+  "After one-time cross-skill setup, apply only active, reusable records whose preconditions match the coding task.",
 ]
 
 [[routes]]
