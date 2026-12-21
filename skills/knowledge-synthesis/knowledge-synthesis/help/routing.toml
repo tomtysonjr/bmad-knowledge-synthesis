@@ -1,0 +1,13 @@
+[module]
+role = "Turn a resolved failure into human-approved recovery guidance."
+not_for = "Automatic interception, retry orchestration, or unattended interaction."
+rules = [
+  "Offer the skill after a resolved failure when the developer wants to preserve its lesson.",
+]
+
+[[routes]]
+kind = "intent"
+when = "Preserve or synthesize the lesson from a resolved failure"
+recommend = "knowledge-synthesis"
+why = "Uses available evidence and human confirmation to save recovery guidance."
+topic = "knowledge-synthesis/guidance"
