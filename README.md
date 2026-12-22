@@ -1,8 +1,8 @@
-# Knowledge Synthesis
+# BMad Knowledge Synthesis
 
-A community module for capturing approved lessons from resolved failures and reusing them in future coding tasks in the same project.
+A BMad community module for capturing approved lessons from resolved failures and reusing them in future coding tasks in the same project.
 
-The `knowledge-synthesis` skill uses available evidence to propose recovery guidance. The developer can correct or decline the synopsis; no record is written without approval. After one-time setup, BMad coding workflows automatically consult applicable reusable records. See [Knowledge Synthesis](docs/knowledge-synthesis.md).
+The BMad `knowledge-synthesis` skill uses available evidence to propose recovery guidance. The developer can correct or decline the synopsis; no record is written without approval. After one-time setup, BMad coding workflows automatically consult applicable reusable records. See [Knowledge Synthesis](docs/knowledge-synthesis.md).
 
 ## Local setup
 
